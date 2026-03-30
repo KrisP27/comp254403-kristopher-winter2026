@@ -1,10 +1,6 @@
 package Exercise3;
 
-import ExampleCode.HeapPriorityQueue;
-import ExampleCode.Entry;
-import ExampleCode.DefaultComparator;
 import java.util.ArrayList;
-import java.util.Comparator;
 
 public class exercise3 {
     public static void main(String[] args) {
@@ -26,7 +22,7 @@ public class exercise3 {
     }
 
     //Create Heap array
-    private static ArrayList<Integer> heap = new ArrayList<>();
+    private static final ArrayList<Integer> heap = new ArrayList<>();
 
     //Upheap Recursively
     private static void upheap(int j) {
