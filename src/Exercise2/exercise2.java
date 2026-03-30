@@ -19,7 +19,7 @@ public class exercise2 {
 
         //Postorder would be: 7 4 5 2 6 3 1
 
-        System.out.print("Preorder traversal: ");
+        System.out.println("Preorder traversal: ");
         postorderHeight(tree, root);
     }
 
